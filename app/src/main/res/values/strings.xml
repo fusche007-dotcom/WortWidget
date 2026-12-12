@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wort Widget</string>
+    <string name="widget_name">Немецкое слово</string>
+    <string name="widget_description">Новое немецкое слово прямо на главном экране</string>
+    <string name="next">Следующее слово</string>
+    <string name="learned">Выучено</string>
+</resources>
