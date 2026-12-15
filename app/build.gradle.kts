@@ -14,8 +14,8 @@ android {
         applicationId = "app.wortwidget"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.0.1"
+        versionCode = 3
+        versionName = "1.1"
     }
 
     // Ключ подписи берётся из keystore/keystore.properties (не в git). Если файла нет — debug-ключ.

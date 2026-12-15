@@ -317,3 +317,433 @@ B1	ziemlich			довольно	Das ist ziemlich teuer.	Это довольно �
 B1	sogar			даже	Er spricht sogar Chinesisch.	Он говорит даже по-китайски.
 B1	inzwischen			тем временем; уже	Inzwischen spreche ich gut Deutsch.	Теперь я уже хорошо говорю по-немецки.
 B1	rechtzeitig			своевременно	Wir sind rechtzeitig angekommen.	Мы прибыли вовремя.
+A1	Sohn	der	Söhne	сын	Mein Sohn ist fünf Jahre alt.	Моему сыну пять лет.
+A1	Tochter	die	Töchter	дочь	Ihre Tochter studiert in Wien.	Её дочь учится в Вене.
+A1	Eltern	die	Eltern	родители (мн. ч.)	Meine Eltern wohnen in Astana.	Мои родители живут в Астане.
+A1	Oma	die	Omas	бабушка	Meine Oma backt Kuchen.	Моя бабушка печёт пирог.
+A1	Opa	der	Opas	дедушка	Mein Opa liest die Zeitung.	Мой дедушка читает газету.
+A1	Baby	das	Babys	младенец	Das Baby lacht.	Малыш смеётся.
+A1	Leute	die	Leute	люди (мн. ч.)	Hier sind viele Leute.	Здесь много людей.
+A1	Lehrer	der	Lehrer	учитель	Der Lehrer erklärt die Grammatik.	Учитель объясняет грамматику.
+A1	Student	der	Studenten	студент	Der Student wohnt im Wohnheim.	Студент живёт в общежитии.
+A1	Zahl	die	Zahlen	число	Schreib die Zahl auf!	Запиши число!
+A1	Adresse	die	Adressen	адрес	Wie ist deine Adresse?	Какой у тебя адрес?
+A1	Telefon	das	Telefone	телефон	Das Telefon klingelt.	Звонит телефон.
+A1	Computer	der	Computer	компьютер	Der Computer ist langsam.	Компьютер медленный.
+A1	Brief	der	Briefe	письмо	Ich schreibe einen Brief.	Я пишу письмо.
+A1	Zeitung	die	Zeitungen	газета	Er liest jeden Tag die Zeitung.	Он каждый день читает газету.
+A1	Film	der	Filme	фильм	Der Film beginnt um acht.	Фильм начинается в восемь.
+A1	Kino	das	Kinos	кино, кинотеатр	Gehen wir ins Kino?	Пойдём в кино?
+A1	Musik	die		музыка	Ich höre gern Musik.	Я люблю слушать музыку.
+A1	Sport	der		спорт	Sport macht Spaß.	Спорт — это весело.
+A1	Spiel	das	Spiele	игра	Das Spiel ist spannend.	Игра захватывающая.
+A1	Ball	der	Bälle	мяч	Der Ball ist rund.	Мяч круглый.
+A1	Garten	der	Gärten	сад	Im Garten blühen Blumen.	В саду цветут цветы.
+A1	Blume	die	Blumen	цветок	Die Blume riecht gut.	Цветок хорошо пахнет.
+A1	Baum	der	Bäume	дерево	Der Baum ist sehr alt.	Дерево очень старое.
+A1	Sofa	das	Sofas	диван	Das Sofa ist bequem.	Диван удобный.
+A1	Lampe	die	Lampen	лампа	Die Lampe ist kaputt.	Лампа сломана.
+A1	Bad	das	Bäder	ванная	Das Bad ist klein.	Ванная маленькая.
+A1	Toilette	die	Toiletten	туалет	Wo ist die Toilette?	Где туалет?
+A1	Kühlschrank	der	Kühlschränke	холодильник	Die Milch ist im Kühlschrank.	Молоко в холодильнике.
+A1	Glas	das	Gläser	стакан; стекло	Ein Glas Wasser, bitte.	Стакан воды, пожалуйста.
+A1	Tasse	die	Tassen	чашка	Ich trinke eine Tasse Tee.	Я пью чашку чая.
+A1	Teller	der	Teller	тарелка	Der Teller ist leer.	Тарелка пустая.
+A1	Löffel	der	Löffel	ложка	Ich brauche einen Löffel.	Мне нужна ложка.
+A1	Messer	das	Messer	нож	Das Messer ist scharf.	Нож острый.
+A1	Gabel	die	Gabeln	вилка	Hier ist eine Gabel.	Вот вилка.
+A1	Suppe	die	Suppen	суп	Die Suppe ist heiß.	Суп горячий.
+A1	Salat	der	Salate	салат	Ich esse einen Salat.	Я ем салат.
+A1	Kartoffel	die	Kartoffeln	картофель	Wir essen Kartoffeln mit Fleisch.	Мы едим картошку с мясом.
+A1	Reis	der		рис	Der Reis ist fertig.	Рис готов.
+A1	Nudel	die	Nudeln	макаронина; лапша	Kinder lieben Nudeln.	Дети любят макароны.
+A1	Gemüse	das		овощи	Gemüse ist gesund.	Овощи полезны.
+A1	Obst	das		фрукты	Ich kaufe Obst auf dem Markt.	Я покупаю фрукты на рынке.
+A1	Banane	die	Bananen	банан	Die Banane ist gelb.	Банан жёлтый.
+A1	Zucker	der		сахар	Ich trinke Kaffee ohne Zucker.	Я пью кофе без сахара.
+A1	Salz	das		соль	Gib mir bitte das Salz.	Передай мне, пожалуйста, соль.
+A1	Butter	die		сливочное масло	Brot mit Butter schmeckt gut.	Хлеб с маслом вкусный.
+A1	Kuchen	der	Kuchen	пирог, торт	Der Kuchen ist lecker.	Пирог вкусный.
+A1	Saft	der	Säfte	сок	Ich möchte einen Orangensaft.	Я хочу апельсиновый сок.
+A1	Bier	das	Biere	пиво	Ein Bier, bitte.	Одно пиво, пожалуйста.
+A1	Wein	der	Weine	вино	Der Wein kommt aus Italien.	Вино из Италии.
+A1	Restaurant	das	Restaurants	ресторан	Das Restaurant ist voll.	Ресторан полон.
+A1	Supermarkt	der	Supermärkte	супермаркет	Der Supermarkt ist um die Ecke.	Супермаркет за углом.
+A1	Markt	der	Märkte	рынок	Am Samstag gehe ich auf den Markt.	В субботу я иду на рынок.
+A1	Bank	die	Banken	банк; скамейка	Die Bank öffnet um neun.	Банк открывается в девять.
+A1	Post	die		почта	Ich gehe zur Post.	Я иду на почту.
+A1	Hotel	das	Hotels	гостиница	Das Hotel liegt im Zentrum.	Гостиница в центре.
+A1	Kirche	die	Kirchen	церковь	Die Kirche ist sehr alt.	Церковь очень старая.
+A1	Park	der	Parks	парк	Wir gehen im Park spazieren.	Мы гуляем в парке.
+A1	Platz	der	Plätze	площадь; место	Ist der Platz frei?	Это место свободно?
+A1	Weg	der	Wege	путь, дорога	Ich kenne den Weg.	Я знаю дорогу.
+A1	Ticket	das	Tickets	билет	Hast du schon ein Ticket?	У тебя уже есть билет?
+A1	Taxi	das	Taxis	такси	Wir nehmen ein Taxi.	Мы берём такси.
+A1	Flugzeug	das	Flugzeuge	самолёт	Das Flugzeug landet pünktlich.	Самолёт приземляется вовремя.
+A1	Ampel	die	Ampeln	светофор	Die Ampel ist rot.	Светофор красный.
+A1	Stunde	die	Stunden	час	Der Kurs dauert eine Stunde.	Курс длится час.
+A1	Minute	die	Minuten	минута	Warte eine Minute!	Подожди минуту!
+A1	Montag	der	Montage	понедельник	Am Montag arbeite ich.	В понедельник я работаю.
+A1	Sonntag	der	Sonntage	воскресенье	Am Sonntag schlafe ich lange.	В воскресенье я долго сплю.
+A1	Sommer	der	Sommer	лето	Im Sommer ist es heiß.	Летом жарко.
+A1	Winter	der	Winter	зима	Im Winter schneit es.	Зимой идёт снег.
+A1	Schnee	der		снег	Der Schnee ist weiß.	Снег белый.
+A1	Farbe	die	Farben	цвет; краска	Was ist deine Lieblingsfarbe?	Какой твой любимый цвет?
+A1	Auge	das	Augen	глаз	Sie hat blaue Augen.	У неё голубые глаза.
+A1	Bein	das	Beine	нога	Mein Bein tut weh.	У меня болит нога.
+A1	Bauch	der	Bäuche	живот	Ich habe Bauchschmerzen.	У меня болит живот.
+A1	Zahn	der	Zähne	зуб	Putz dir die Zähne!	Почисти зубы!
+A1	Hemd	das	Hemden	рубашка	Das Hemd ist weiß.	Рубашка белая.
+A1	Hose	die	Hosen	брюки	Die Hose ist zu lang.	Брюки слишком длинные.
+A1	Mantel	der	Mäntel	пальто	Zieh deinen Mantel an!	Надень пальто!
+A1	Ausweis	der	Ausweise	удостоверение личности	Zeigen Sie bitte Ihren Ausweis.	Покажите, пожалуйста, ваше удостоверение.
+A1	Kurs	der	Kurse	курс	Der Deutschkurs beginnt im Mai.	Курс немецкого начинается в мае.
+A1	Hausaufgabe	die	Hausaufgaben	домашнее задание	Hast du die Hausaufgaben gemacht?	Ты сделал домашнее задание?
+A1	Wort	das	Wörter	слово	Wie heißt das Wort auf Deutsch?	Как это слово по-немецки?
+A1	Satz	der	Sätze	предложение	Lies den Satz laut.	Прочитай предложение вслух.
+A1	tanzen			танцевать	Wir tanzen die ganze Nacht.	Мы танцуем всю ночь.
+A1	singen			петь	Sie singt sehr schön.	Она очень красиво поёт.
+A1	schwimmen			плавать	Im Sommer schwimme ich im See.	Летом я плаваю в озере.
+A1	laufen			бегать; идти пешком	Ich laufe jeden Morgen.	Я бегаю каждое утро.
+A1	sitzen			сидеть	Er sitzt am Fenster.	Он сидит у окна.
+A1	stehen			стоять	Das Auto steht vor dem Haus.	Машина стоит перед домом.
+A1	liegen			лежать	Das Handy liegt auf dem Tisch.	Телефон лежит на столе.
+A1	geben			давать	Gib mir bitte das Buch.	Дай мне, пожалуйста, книгу.
+A1	nehmen			брать	Ich nehme den Bus.	Я еду на автобусе.
+A1	bekommen			получать	Ich habe einen Brief bekommen.	Я получил письмо.
+A1	bleiben			оставаться	Ich bleibe heute zu Hause.	Сегодня я остаюсь дома.
+A1	lieben			любить	Ich liebe dich.	Я тебя люблю.
+A1	mögen			нравиться, любить	Ich mag Schokolade.	Я люблю шоколад.
+A1	wollen			хотеть	Was willst du machen?	Что ты хочешь делать?
+A1	dürfen			иметь разрешение	Darf ich hier rauchen?	Можно здесь курить?
+A1	sollen			быть должным (по чужой воле)	Du sollst mehr schlafen.	Тебе нужно больше спать.
+A1	zeigen			показывать	Kannst du mir den Weg zeigen?	Можешь показать мне дорогу?
+A1	schließen			закрывать	Bitte schließ die Tür.	Пожалуйста, закрой дверь.
+A1	beginnen			начинать(ся)	Der Kurs beginnt morgen.	Курс начинается завтра.
+A1	enden			заканчиваться	Der Film endet um zehn.	Фильм заканчивается в десять.
+A1	reparieren			ремонтировать	Er repariert das Fahrrad.	Он чинит велосипед.
+A1	putzen			чистить, убирать	Am Samstag putze ich die Wohnung.	В субботу я убираю квартиру.
+A1	waschen			мыть, стирать	Ich wasche meine Kleidung.	Я стираю свою одежду.
+A1	duschen			принимать душ	Ich dusche jeden Morgen.	Я принимаю душ каждое утро.
+A1	lachen			смеяться	Warum lachst du?	Почему ты смеёшься?
+A1	weinen			плакать	Das Kind weint.	Ребёнок плачет.
+A1	lang			длинный; долгий	Der Weg ist lang.	Дорога длинная.
+A1	kurz			короткий	Die Pause ist kurz.	Перерыв короткий.
+A1	schnell			быстрый; быстро	Er fährt zu schnell.	Он ездит слишком быстро.
+A1	langsam			медленный; медленно	Sprechen Sie bitte langsam.	Говорите, пожалуйста, медленно.
+A1	richtig			правильный	Das ist richtig.	Это правильно.
+A1	falsch			неправильный	Die Antwort ist falsch.	Ответ неправильный.
+A1	heiß			горячий; жаркий	Heute ist es heiß.	Сегодня жарко.
+A1	frei			свободный	Ist hier noch frei?	Здесь свободно?
+A1	lecker			вкусный	Das Essen ist lecker.	Еда вкусная.
+A1	nett			милый, приятный	Deine Schwester ist nett.	Твоя сестра милая.
+A1	hungrig			голодный	Ich bin hungrig.	Я голоден.
+A1	jetzt			сейчас	Ich habe jetzt keine Zeit.	У меня сейчас нет времени.
+A1	gestern			вчера	Gestern war ich im Kino.	Вчера я был в кино.
+A1	später			позже	Bis später!	До встречи!
+A1	dort			там	Dort ist der Bahnhof.	Там вокзал.
+A1	viel			много	Ich habe viel Arbeit.	У меня много работы.
+A1	wenig			мало	Ich habe wenig Zeit.	У меня мало времени.
+A1	sehr			очень	Das ist sehr gut.	Это очень хорошо.
+A1	auch			тоже	Ich komme auch.	Я тоже приду.
+A1	nie			никогда	Ich rauche nie.	Я никогда не курю.
+A2	Gast	der	Gäste	гость	Wir haben heute Gäste.	Сегодня у нас гости.
+A2	Party	die	Partys	вечеринка	Kommst du zu meiner Party?	Придёшь на мою вечеринку?
+A2	Feier	die	Feiern	праздник, торжество	Die Feier war schön.	Праздник был прекрасным.
+A2	Ferien	die	Ferien	каникулы (мн. ч.)	In den Ferien fahren wir weg.	На каникулах мы уезжаем.
+A2	Strand	der	Strände	пляж	Wir liegen am Strand.	Мы лежим на пляже.
+A2	See	der	Seen	озеро	Der See ist sehr tief.	Озеро очень глубокое.
+A2	Insel	die	Inseln	остров	Die Insel ist klein.	Остров маленький.
+A2	Fluss	der	Flüsse	река	Der Fluss fließt durch die Stadt.	Река течёт через город.
+A2	Dorf	das	Dörfer	деревня	Meine Oma wohnt in einem Dorf.	Моя бабушка живёт в деревне.
+A2	Gebäude	das	Gebäude	здание	Das Gebäude ist modern.	Здание современное.
+A2	Stock	der	Stockwerke	этаж	Ich wohne im dritten Stock.	Я живу на третьем этаже.
+A2	Aufzug	der	Aufzüge	лифт	Der Aufzug ist kaputt.	Лифт сломан.
+A2	Treppe	die	Treppen	лестница	Nimm die Treppe!	Иди по лестнице!
+A2	Heizung	die	Heizungen	отопление	Die Heizung funktioniert nicht.	Отопление не работает.
+A2	Möbel	die	Möbel	мебель (мн. ч.)	Wir kaufen neue Möbel.	Мы покупаем новую мебель.
+A2	Schrank	der	Schränke	шкаф	Die Kleider hängen im Schrank.	Платья висят в шкафу.
+A2	Spiegel	der	Spiegel	зеркало	Der Spiegel hängt im Bad.	Зеркало висит в ванной.
+A2	Kissen	das	Kissen	подушка	Das Kissen ist weich.	Подушка мягкая.
+A2	Müll	der		мусор	Bring bitte den Müll raus.	Вынеси, пожалуйста, мусор.
+A2	Kasse	die	Kassen	касса	Bitte zahlen Sie an der Kasse.	Пожалуйста, оплатите на кассе.
+A2	Preis	der	Preise	цена	Der Preis ist zu hoch.	Цена слишком высокая.
+A2	Quittung	die	Quittungen	чек, квитанция	Brauchen Sie eine Quittung?	Вам нужен чек?
+A2	Karte	die	Karten	карта; открытка; билет	Kann ich mit Karte zahlen?	Можно расплатиться картой?
+A2	Paket	das	Pakete	посылка	Das Paket ist angekommen.	Посылка пришла.
+A2	Formular	das	Formulare	бланк, анкета	Füllen Sie bitte das Formular aus.	Заполните, пожалуйста, бланк.
+A2	Unterschrift	die	Unterschriften	подпись	Hier fehlt Ihre Unterschrift.	Здесь не хватает вашей подписи.
+A2	Pass	der	Pässe	паспорт	Mein Pass ist abgelaufen.	Срок действия моего паспорта истёк.
+A2	Grenze	die	Grenzen	граница	Wir fahren über die Grenze.	Мы пересекаем границу.
+A2	Gepäck	das		багаж	Wo ist mein Gepäck?	Где мой багаж?
+A2	Verspätung	die	Verspätungen	опоздание	Der Zug hat zehn Minuten Verspätung.	Поезд опаздывает на десять минут.
+A2	Gleis	das	Gleise	путь (на вокзале)	Der Zug fährt von Gleis drei.	Поезд отправляется с третьего пути.
+A2	Haltestelle	die	Haltestellen	остановка	Wo ist die nächste Haltestelle?	Где ближайшая остановка?
+A2	Unfall	der	Unfälle	авария, несчастный случай	Es gab einen Unfall.	Произошла авария.
+A2	Polizei	die		полиция	Ruf die Polizei!	Вызови полицию!
+A2	Feuerwehr	die	Feuerwehren	пожарная команда	Die Feuerwehr kommt sofort.	Пожарные сразу приезжают.
+A2	Notfall	der	Notfälle	экстренный случай	Im Notfall ruf 112 an.	В экстренном случае звони 112.
+A2	Fieber	das		температура, жар	Das Kind hat Fieber.	У ребёнка температура.
+A2	Husten	der		кашель	Ich habe starken Husten.	У меня сильный кашель.
+A2	Tablette	die	Tabletten	таблетка	Nimm eine Tablette.	Прими таблетку.
+A2	Rezept	das	Rezepte	рецепт	Der Arzt schreibt ein Rezept.	Врач выписывает рецепт.
+A2	Körper	der	Körper	тело	Sport ist gut für den Körper.	Спорт полезен для тела.
+A2	Rücken	der	Rücken	спина	Mein Rücken tut weh.	У меня болит спина.
+A2	Haar	das	Haare	волос	Sie hat lange Haare.	У неё длинные волосы.
+A2	Gesicht	das	Gesichter	лицо	Er hat ein freundliches Gesicht.	У него приветливое лицо.
+A2	Stimme	die	Stimmen	голос	Sie hat eine schöne Stimme.	У неё красивый голос.
+A2	Lied	das	Lieder	песня	Das Lied gefällt mir.	Мне нравится эта песня.
+A2	Konzert	das	Konzerte	концерт	Das Konzert war super.	Концерт был отличным.
+A2	Museum	das	Museen	музей	Das Museum ist montags geschlossen.	Музей по понедельникам закрыт.
+A2	Ausstellung	die	Ausstellungen	выставка	Die Ausstellung ist sehr interessant.	Выставка очень интересная.
+A2	Bild	das	Bilder	картина; изображение	Das Bild hängt an der Wand.	Картина висит на стене.
+A2	Foto	das	Fotos	фотография	Darf ich ein Foto machen?	Можно сфотографировать?
+A2	Mannschaftsspiel	das	Mannschaftsspiele	командная игра	Fußball ist ein Mannschaftsspiel.	Футбол — командная игра.
+A2	Training	das	Trainings	тренировка	Das Training beginnt um sechs.	Тренировка начинается в шесть.
+A2	Internet	das		интернет	Das Internet ist langsam.	Интернет медленный.
+A2	Passwort	das	Passwörter	пароль	Ich habe mein Passwort vergessen.	Я забыл свой пароль.
+A2	Bildschirm	der	Bildschirme	экран	Der Bildschirm ist dunkel.	Экран тёмный.
+A2	Drucker	der	Drucker	принтер	Der Drucker druckt nicht.	Принтер не печатает.
+A2	Besprechung	die	Besprechungen	совещание	Die Besprechung dauert eine Stunde.	Совещание длится час.
+A2	Chef	der	Chefs	начальник	Mein Chef ist im Urlaub.	Мой начальник в отпуске.
+A2	Kunde	der	Kunden	клиент	Der Kunde wartet schon.	Клиент уже ждёт.
+A2	Stelle	die	Stellen	место, должность	Ich suche eine neue Stelle.	Я ищу новую работу.
+A2	Pause	die	Pausen	перерыв	Machen wir eine Pause!	Давайте сделаем перерыв!
+A2	Lebensmittel	die	Lebensmittel	продукты питания	Lebensmittel werden teurer.	Продукты дорожают.
+A2	Flasche	die	Flaschen	бутылка	Eine Flasche Wasser, bitte.	Бутылку воды, пожалуйста.
+A2	Packung	die	Packungen	упаковка, пачка	Ich kaufe eine Packung Reis.	Я покупаю пачку риса.
+A2	Stück	das	Stücke	кусок; штука	Möchtest du ein Stück Kuchen?	Хочешь кусок пирога?
+A2	Speisekarte	die	Speisekarten	меню	Die Speisekarte, bitte.	Меню, пожалуйста.
+A2	Trinkgeld	das		чаевые	Wir geben zehn Prozent Trinkgeld.	Мы даём десять процентов чаевых.
+A2	ankommen			прибывать	Wann kommt der Zug an?	Когда прибывает поезд?
+A2	abfahren			отправляться	Der Bus fährt um acht ab.	Автобус отправляется в восемь.
+A2	umsteigen			делать пересадку	In Köln müssen wir umsteigen.	В Кёльне нам нужно пересесть.
+A2	aussteigen			выходить (из транспорта)	Wir steigen hier aus.	Мы выходим здесь.
+A2	einsteigen			садиться (в транспорт)	Bitte einsteigen!	Пожалуйста, садитесь!
+A2	abholen			забирать, встречать	Ich hole dich vom Bahnhof ab.	Я встречу тебя на вокзале.
+A2	ausfüllen			заполнять	Bitte füllen Sie das Formular aus.	Пожалуйста, заполните бланк.
+A2	unterschreiben			подписывать	Unterschreiben Sie hier.	Подпишите здесь.
+A2	mieten			снимать (в аренду)	Wir mieten eine Wohnung.	Мы снимаем квартиру.
+A2	feiern			праздновать	Wir feiern meinen Geburtstag.	Мы празднуем мой день рождения.
+A2	einladen			приглашать	Ich lade dich zum Essen ein.	Я приглашаю тебя на обед.
+A2	schenken			дарить	Was schenkst du ihr?	Что ты ей подаришь?
+A2	treffen			встречать	Ich treffe meine Freunde.	Я встречаюсь с друзьями.
+A2	kennenlernen			знакомиться	Ich habe ihn in Berlin kennengelernt.	Я познакомился с ним в Берлине.
+A2	heiraten			жениться, выходить замуж	Sie heiraten im Sommer.	Они женятся летом.
+A2	wechseln			менять	Ich möchte Geld wechseln.	Я хочу обменять деньги.
+A2	tragen			нести; носить (одежду)	Sie trägt ein rotes Kleid.	Она в красном платье.
+A2	anziehen			надевать	Zieh dich warm an!	Оденься тепло!
+A2	ausziehen			снимать (одежду); съезжать	Zieh die Schuhe aus!	Сними обувь!
+A2	passieren			случаться	Was ist passiert?	Что случилось?
+A2	benutzen			использовать	Darf ich dein Handy benutzen?	Можно воспользоваться твоим телефоном?
+A2	funktionieren			работать (о технике)	Das Handy funktioniert nicht.	Телефон не работает.
+A2	versuchen			пытаться	Ich versuche es noch einmal.	Я попробую ещё раз.
+A2	üben			упражняться	Ich übe jeden Tag Deutsch.	Я каждый день практикую немецкий.
+A2	wiederholen			повторять	Können Sie das bitte wiederholen?	Не могли бы вы повторить?
+A2	beschreiben			описывать	Beschreib mir dein Zimmer.	Опиши мне свою комнату.
+A2	verkaufen			продавать	Er verkauft sein Auto.	Он продаёт свою машину.
+A2	zufrieden			довольный	Ich bin mit der Arbeit zufrieden.	Я доволен работой.
+A2	gefährlich			опасный	Das ist sehr gefährlich.	Это очень опасно.
+A2	sicher			безопасный; уверенный	Bist du sicher?	Ты уверен?
+A2	möglichst			по возможности	Komm möglichst früh.	Приходи как можно раньше.
+A2	bequem			удобный	Die Schuhe sind bequem.	Обувь удобная.
+A2	sauber			чистый	Die Küche ist sauber.	Кухня чистая.
+A2	schmutzig			грязный	Deine Hose ist schmutzig.	Твои брюки грязные.
+A2	nass			мокрый	Meine Haare sind nass.	У меня мокрые волосы.
+A2	trocken			сухой	Die Wäsche ist trocken.	Бельё сухое.
+A2	hell			светлый	Das Zimmer ist hell.	Комната светлая.
+A2	dunkel			тёмный	Im Winter ist es früh dunkel.	Зимой рано темнеет.
+A2	nervös			нервный	Vor der Prüfung bin ich nervös.	Перед экзаменом я нервничаю.
+A2	verheiratet			женатый, замужняя	Sind Sie verheiratet?	Вы женаты?
+A2	ledig			холост, не замужем	Er ist noch ledig.	Он ещё холост.
+A2	geöffnet			открыто	Das Geschäft ist bis 20 Uhr geöffnet.	Магазин открыт до 20 часов.
+A2	geschlossen			закрыто	Sonntags ist alles geschlossen.	По воскресеньям всё закрыто.
+A2	bald			скоро	Bis bald!	До скорого!
+A2	sofort			сразу, немедленно	Komm sofort her!	Иди сюда немедленно!
+A2	früher			раньше, прежде	Früher habe ich in Almaty gewohnt.	Раньше я жил в Алматы.
+A2	danach			после этого	Danach gehen wir essen.	После этого мы пойдём поесть.
+A2	überall			везде	Überall liegt Schnee.	Везде лежит снег.
+A2	genug			достаточно	Ich habe genug gegessen.	Я достаточно поел.
+B1	Alltag	der		повседневная жизнь	Im Alltag spreche ich Deutsch.	В повседневной жизни я говорю по-немецки.
+B1	Aufgabe	die	Aufgaben	задача, задание	Das ist eine schwierige Aufgabe.	Это трудная задача.
+B1	Ausnahme	die	Ausnahmen	исключение	Keine Regel ohne Ausnahme.	Нет правил без исключений.
+B1	Regel	die	Regeln	правило	Das ist gegen die Regeln.	Это против правил.
+B1	Bedeutung	die	Bedeutungen	значение	Was ist die Bedeutung dieses Wortes?	Каково значение этого слова?
+B1	Eindruck	der	Eindrücke	впечатление	Er macht einen guten Eindruck.	Он производит хорошее впечатление.
+B1	Erklärung	die	Erklärungen	объяснение	Danke für die Erklärung.	Спасибо за объяснение.
+B1	Forschung	die	Forschungen	исследование	Sie arbeitet in der Forschung.	Она работает в науке.
+B1	Wissenschaft	die	Wissenschaften	наука	Die Wissenschaft entwickelt sich schnell.	Наука быстро развивается.
+B1	Kenntnis	die	Kenntnisse	знание	Gute Deutschkenntnisse sind wichtig.	Хорошее знание немецкого важно.
+B1	Fähigkeit	die	Fähigkeiten	способность	Sie hat viele Fähigkeiten.	У неё много способностей.
+B1	Leistung	die	Leistungen	результат, достижение	Das ist eine tolle Leistung.	Это отличный результат.
+B1	Wirtschaft	die		экономика	Die Wirtschaft wächst.	Экономика растёт.
+B1	Unternehmen	das	Unternehmen	предприятие	Das Unternehmen sucht Mitarbeiter.	Предприятие ищет сотрудников.
+B1	Mitarbeiter	der	Mitarbeiter	сотрудник	Die Firma hat 200 Mitarbeiter.	В фирме 200 сотрудников.
+B1	Arbeitgeber	der	Arbeitgeber	работодатель	Mein Arbeitgeber zahlt pünktlich.	Мой работодатель платит вовремя.
+B1	Lebenslauf	der	Lebensläufe	резюме	Schicken Sie uns Ihren Lebenslauf.	Пришлите нам своё резюме.
+B1	Erfahrungsbericht	der	Erfahrungsberichte	отзыв (об опыте)	Ich habe einen Erfahrungsbericht gelesen.	Я прочитал отзыв.
+B1	Steuer	die	Steuern	налог	Wir zahlen hohe Steuern.	Мы платим высокие налоги.
+B1	Konto	das	Konten	счёт (в банке)	Ich eröffne ein Konto.	Я открываю счёт.
+B1	Kredit	der	Kredite	кредит	Wir brauchen einen Kredit für das Haus.	Нам нужен кредит на дом.
+B1	Rente	die	Renten	пенсия	Mein Opa ist in Rente.	Мой дедушка на пенсии.
+B1	Bürger	der	Bürger	гражданин	Alle Bürger dürfen wählen.	Все граждане могут голосовать.
+B1	Regierung	die	Regierungen	правительство	Die Regierung plant neue Gesetze.	Правительство планирует новые законы.
+B1	Gesetz	das	Gesetze	закон	Das Gesetz gilt ab Januar.	Закон действует с января.
+B1	Wahl	die	Wahlen	выбор; выборы	Du hast die Wahl.	Выбор за тобой.
+B1	Recht	das	Rechte	право	Jeder hat das Recht auf Bildung.	Каждый имеет право на образование.
+B1	Pflicht	die	Pflichten	обязанность	Das ist deine Pflicht.	Это твоя обязанность.
+B1	Bildung	die		образование	Bildung ist der Schlüssel zum Erfolg.	Образование — ключ к успеху.
+B1	Studium	das	Studien	учёба в вузе	Nach dem Studium will ich reisen.	После учёбы я хочу путешествовать.
+B1	Abschluss	der	Abschlüsse	окончание; диплом	Sie hat einen Abschluss in Informatik.	У неё диплом по информатике.
+B1	Zeugnis	das	Zeugnisse	аттестат; характеристика	Ich habe ein gutes Zeugnis.	У меня хороший аттестат.
+B1	Klima	das		климат	Das Klima ändert sich.	Климат меняется.
+B1	Energie	die	Energien	энергия	Wir müssen Energie sparen.	Нам нужно экономить энергию.
+B1	Natur	die		природа	Ich bin gern in der Natur.	Я люблю бывать на природе.
+B1	Tier	das	Tiere	животное	Welches Tier magst du?	Какое животное тебе нравится?
+B1	Gesundheitswesen	das		здравоохранение	Er arbeitet im Gesundheitswesen.	Он работает в здравоохранении.
+B1	Krankheit	die	Krankheiten	болезнь	Die Krankheit ist nicht gefährlich.	Болезнь не опасная.
+B1	Verletzung	die	Verletzungen	травма	Die Verletzung ist schwer.	Травма серьёзная.
+B1	Ernährung	die		питание	Gesunde Ernährung ist wichtig.	Здоровое питание важно.
+B1	Stress	der		стресс	Ich habe viel Stress bei der Arbeit.	У меня много стресса на работе.
+B1	Freizeit	die		свободное время	Was machst du in deiner Freizeit?	Что ты делаешь в свободное время?
+B1	Veranstaltung	die	Veranstaltungen	мероприятие	Die Veranstaltung beginnt um sieben.	Мероприятие начинается в семь.
+B1	Eintritt	der		вход; плата за вход	Der Eintritt ist frei.	Вход свободный.
+B1	Werbung	die		реклама	Im Fernsehen gibt es zu viel Werbung.	По телевизору слишком много рекламы.
+B1	Zeitschrift	die	Zeitschriften	журнал	Ich lese eine Zeitschrift.	Я читаю журнал.
+B1	Sendung	die	Sendungen	передача (ТВ, радио)	Die Sendung ist sehr beliebt.	Эта передача очень популярна.
+B1	Gerät	das	Geräte	прибор, устройство	Das Gerät ist ganz neu.	Устройство совсем новое.
+B1	Anzeige	die	Anzeigen	объявление	Ich habe eine Anzeige in der Zeitung gelesen.	Я прочитал объявление в газете.
+B1	Beschwerde	die	Beschwerden	жалоба	Ich habe eine Beschwerde.	У меня есть жалоба.
+B1	Gefahr	die	Gefahren	опасность	Es besteht keine Gefahr.	Опасности нет.
+B1	Schaden	der	Schäden	ущерб	Der Schaden ist groß.	Ущерб большой.
+B1	Mangel	der	Mängel	недостаток, нехватка	Es gibt einen Mangel an Ärzten.	Не хватает врачей.
+B1	Bedingung	die	Bedingungen	условие	Unter einer Bedingung!	При одном условии!
+B1	Rücksicht	die		уважение, внимание к другим	Nimm Rücksicht auf andere!	Считайся с другими!
+B1	Vorurteil	das	Vorurteile	предрассудок	Das ist nur ein Vorurteil.	Это всего лишь предрассудок.
+B1	Heimat	die		родина	Kasachstan ist meine Heimat.	Казахстан — моя родина.
+B1	Sehnsucht	die		тоска, сильное желание	Ich habe Sehnsucht nach meiner Familie.	Я скучаю по своей семье.
+B1	Erinnerung	die	Erinnerungen	воспоминание	Das ist eine schöne Erinnerung.	Это прекрасное воспоминание.
+B1	sich bedanken			благодарить	Ich möchte mich bedanken.	Я хотел бы поблагодарить.
+B1	sich entschuldigen			извиняться	Ich entschuldige mich für die Verspätung.	Прошу прощения за опоздание.
+B1	sich verabreden			договориться о встрече	Wir haben uns für Freitag verabredet.	Мы договорились встретиться в пятницу.
+B1	sich verlieben			влюбиться	Er hat sich in sie verliebt.	Он в неё влюбился.
+B1	sich ärgern			злиться	Ärgere dich nicht!	Не злись!
+B1	sich beeilen			торопиться	Beeil dich, der Zug fährt gleich!	Поторопись, поезд сейчас отправится!
+B1	sich vorstellen			представляться; представлять себе	Darf ich mich vorstellen?	Разрешите представиться?
+B1	sich interessieren			интересоваться	Ich interessiere mich für Geschichte.	Я интересуюсь историей.
+B1	sich verhalten			вести себя	Er verhält sich seltsam.	Он ведёт себя странно.
+B1	sich konzentrieren			сосредоточиться	Ich kann mich nicht konzentrieren.	Я не могу сосредоточиться.
+B1	sich erholen			отдыхать, восстанавливаться	Im Urlaub erhole ich mich gut.	В отпуске я хорошо отдыхаю.
+B1	sich verletzen			пораниться	Er hat sich beim Sport verletzt.	Он получил травму на тренировке.
+B1	annehmen			принимать; предполагать	Ich nehme das Angebot an.	Я принимаю предложение.
+B1	ablehnen			отклонять	Sie hat das Angebot abgelehnt.	Она отклонила предложение.
+B1	ausgeben			тратить	Ich gebe zu viel Geld aus.	Я трачу слишком много денег.
+B1	verdienen			зарабатывать	Wie viel verdienst du?	Сколько ты зарабатываешь?
+B1	besitzen			владеть	Er besitzt zwei Autos.	У него две машины.
+B1	bestehen			сдать (экзамен); состоять	Ich habe die Prüfung bestanden.	Я сдал экзамен.
+B1	durchfallen			провалиться (на экзамене)	Er ist durch die Prüfung gefallen.	Он провалил экзамен.
+B1	teilnehmen			участвовать	Ich nehme an dem Kurs teil.	Я участвую в курсе.
+B1	berichten			сообщать	Die Zeitung berichtet über den Unfall.	Газета сообщает об аварии.
+B1	diskutieren			обсуждать	Wir diskutieren über Politik.	Мы обсуждаем политику.
+B1	erwarten			ожидать	Ich erwarte deine Antwort.	Я жду твоего ответа.
+B1	hoffen			надеяться	Ich hoffe, es geht dir gut.	Надеюсь, у тебя всё хорошо.
+B1	fürchten			бояться	Ich fürchte, das ist zu spät.	Боюсь, уже слишком поздно.
+B1	vertrauen			доверять	Ich vertraue dir.	Я тебе доверяю.
+B1	verzeihen			прощать	Verzeih mir bitte!	Прости меня, пожалуйста!
+B1	gelingen			удаваться	Der Kuchen ist mir gut gelungen.	Пирог у меня получился.
+B1	schaffen			справиться, успеть	Wir schaffen das!	Мы справимся!
+B1	verpassen			пропустить, опоздать на	Ich habe den Bus verpasst.	Я опоздал на автобус.
+B1	sich lohnen			стоить того	Der Film lohnt sich.	Фильм стоит посмотреть.
+B1	gehören			принадлежать	Wem gehört das Buch?	Чья это книга?
+B1	benötigen			нуждаться	Wir benötigen mehr Zeit.	Нам нужно больше времени.
+B1	erledigen			выполнить, уладить	Ich muss noch einiges erledigen.	Мне ещё нужно кое-что сделать.
+B1	klappen			получаться (разг.)	Hat alles geklappt?	Всё получилось?
+B1	aufpassen			быть внимательным; присматривать	Pass auf, die Straße ist glatt!	Осторожно, дорога скользкая!
+B1	erfahren			узнавать	Ich habe es gestern erfahren.	Я узнал об этом вчера.
+B1	merken			замечать	Ich habe nichts gemerkt.	Я ничего не заметил.
+B1	sich merken			запоминать	Ich kann mir keine Namen merken.	Я не могу запоминать имена.
+B1	ändern			изменять	Ich habe meine Meinung geändert.	Я изменил своё мнение.
+B1	wachsen			расти	Die Stadt wächst schnell.	Город быстро растёт.
+B1	sinken			опускаться, снижаться	Die Preise sinken.	Цены снижаются.
+B1	steigen			подниматься, расти	Die Mieten steigen jedes Jahr.	Аренда растёт каждый год.
+B1	bekannt			известный	Der Schauspieler ist sehr bekannt.	Этот актёр очень известен.
+B1	berühmt			знаменитый	Sie ist eine berühmte Sängerin.	Она знаменитая певица.
+B1	beliebt			популярный, любимый	Fußball ist sehr beliebt.	Футбол очень популярен.
+B1	fleißig			прилежный	Sie ist eine fleißige Studentin.	Она прилежная студентка.
+B1	faul			ленивый	Heute bin ich faul.	Сегодня мне лень.
+B1	höflich			вежливый	Sei bitte höflich!	Будь, пожалуйста, вежлив!
+B1	unhöflich			невежливый	Das war sehr unhöflich.	Это было очень невежливо.
+B1	stolz			гордый	Ich bin stolz auf dich.	Я тобой горжусь.
+B1	eifersüchtig			ревнивый	Er ist sehr eifersüchtig.	Он очень ревнивый.
+B1	aufgeregt			взволнованный	Die Kinder sind sehr aufgeregt.	Дети очень взволнованы.
+B1	erschöpft			измученный	Nach der Arbeit bin ich erschöpft.	После работы я без сил.
+B1	gleichzeitig			одновременно	Ich kann nicht zwei Dinge gleichzeitig machen.	Я не могу делать два дела одновременно.
+B1	plötzlich			вдруг	Plötzlich ging das Licht aus.	Вдруг погас свет.
+B1	endlich			наконец	Endlich ist Wochenende!	Наконец выходные!
+B1	zuerst			сначала	Zuerst lesen, dann schreiben.	Сначала читать, потом писать.
+B1	schließlich			в конце концов	Schließlich hat er ja gesagt.	В конце концов он согласился.
+B1	ungefähr			примерно	Das kostet ungefähr zehn Euro.	Это стоит примерно десять евро.
+B1	besonders			особенно	Das Essen war besonders gut.	Еда была особенно хорошей.
+B1	jedenfalls			во всяком случае	Jedenfalls rufe ich dich an.	Во всяком случае, я тебе позвоню.
+B1	trotz			несмотря на	Trotz des Regens gehen wir spazieren.	Несмотря на дождь, мы идём гулять.
+B1	während			во время; в то время как	Während des Essens telefoniert man nicht.	Во время еды не разговаривают по телефону.
+B1	damit			чтобы	Ich lerne, damit ich die Prüfung bestehe.	Я учусь, чтобы сдать экзамен.
+B1	sobald			как только	Ich rufe an, sobald ich ankomme.	Я позвоню, как только приеду.
+B1	falls			в случае если	Falls es regnet, bleiben wir zu Hause.	Если пойдёт дождь, мы останемся дома.
+B2	Auswirkung	die	Auswirkungen	последствие, влияние	Das hat negative Auswirkungen.	Это имеет негативные последствия.
+B2	Herausforderung	die	Herausforderungen	вызов, сложная задача	Das ist eine große Herausforderung.	Это большой вызов.
+B2	Maßnahme	die	Maßnahmen	мера	Die Regierung ergreift neue Maßnahmen.	Правительство принимает новые меры.
+B2	Entwicklung	die	Entwicklungen	развитие	Die Entwicklung geht schnell.	Развитие идёт быстро.
+B2	Ansicht	die	Ansichten	взгляд, мнение	Ich bin anderer Ansicht.	Я придерживаюсь другого мнения.
+B2	Einfluss	der	Einflüsse	влияние	Er hat großen Einfluss.	У него большое влияние.
+B2	Verhältnis	das	Verhältnisse	отношение, соотношение	Wir haben ein gutes Verhältnis.	У нас хорошие отношения.
+B2	Umstand	der	Umstände	обстоятельство	Unter diesen Umständen geht das nicht.	При этих обстоятельствах это невозможно.
+B2	Vorgang	der	Vorgänge	процесс	Der Vorgang dauert lange.	Процесс длится долго.
+B2	Anforderung	die	Anforderungen	требование	Die Anforderungen sind hoch.	Требования высокие.
+B2	Angelegenheit	die	Angelegenheiten	дело, вопрос	Das ist meine Angelegenheit.	Это моё дело.
+B2	Zusammenarbeit	die		сотрудничество	Danke für die gute Zusammenarbeit.	Спасибо за хорошее сотрудничество.
+B2	Verbesserung	die	Verbesserungen	улучшение	Das ist eine deutliche Verbesserung.	Это заметное улучшение.
+B2	Nachhaltigkeit	die		устойчивое развитие	Nachhaltigkeit ist heute sehr wichtig.	Устойчивое развитие сегодня очень важно.
+B2	Gleichberechtigung	die		равноправие	Wir kämpfen für Gleichberechtigung.	Мы боремся за равноправие.
+B2	Zuverlässigkeit	die		надёжность	Zuverlässigkeit ist mir wichtig.	Для меня важна надёжность.
+B2	Abhängigkeit	die	Abhängigkeiten	зависимость	Die Abhängigkeit vom Handy wächst.	Зависимость от телефона растёт.
+B2	Bewusstsein	das		сознание, осознание	Das Bewusstsein für die Umwelt wächst.	Растёт осознание экологических проблем.
+B2	Zweck	der	Zwecke	цель, назначение	Zu welchem Zweck?	С какой целью?
+B2	Ausgabe	die	Ausgaben	расход; выпуск	Die Ausgaben sind gestiegen.	Расходы выросли.
+B2	Einnahme	die	Einnahmen	доход	Die Einnahmen sind gesunken.	Доходы снизились.
+B2	Aufwand	der		затраты, усилия	Der Aufwand lohnt sich.	Усилия того стоят.
+B2	Fortschritt	der	Fortschritte	прогресс	Du machst große Fortschritte.	Ты делаешь большие успехи.
+B2	Zustand	der	Zustände	состояние	Das Auto ist in gutem Zustand.	Машина в хорошем состоянии.
+B2	berücksichtigen			учитывать	Wir müssen alle Faktoren berücksichtigen.	Мы должны учитывать все факторы.
+B2	beeinflussen			влиять	Das Wetter beeinflusst meine Laune.	Погода влияет на моё настроение.
+B2	beitragen			способствовать, вносить вклад	Jeder kann etwas beitragen.	Каждый может внести свой вклад.
+B2	bewältigen			справляться	Wir haben die Krise bewältigt.	Мы справились с кризисом.
+B2	gewährleisten			обеспечивать, гарантировать	Wir gewährleisten die Sicherheit.	Мы обеспечиваем безопасность.
+B2	nachweisen			доказывать	Das lässt sich nicht nachweisen.	Это невозможно доказать.
+B2	verzichten			отказываться	Ich verzichte auf Zucker.	Я отказываюсь от сахара.
+B2	ermöglichen			делать возможным	Das Stipendium ermöglicht mir das Studium.	Стипендия даёт мне возможность учиться.
+B2	befürchten			опасаться	Ich befürchte das Schlimmste.	Я опасаюсь худшего.
+B2	betonen			подчёркивать	Er betont, dass es wichtig ist.	Он подчёркивает, что это важно.
+B2	darstellen			представлять, изображать	Die Grafik stellt die Entwicklung dar.	График показывает развитие.
+B2	erfordern			требовать	Das erfordert viel Geduld.	Это требует большого терпения.
+B2	feststellen			устанавливать, констатировать	Der Arzt hat nichts festgestellt.	Врач ничего не обнаружил.
+B2	überwiegen			преобладать	Die Vorteile überwiegen.	Преимущества перевешивают.
+B2	umgehen			обращаться (с чем-то)	Er kann gut mit Kindern umgehen.	Он хорошо ладит с детьми.
+B2	sich auseinandersetzen			разбираться, полемизировать	Wir setzen uns mit dem Thema auseinander.	Мы разбираемся в этой теме.
+B2	sich durchsetzen			добиться своего	Sie hat sich durchgesetzt.	Она добилась своего.
+B2	sich einsetzen			выступать за, бороться за	Er setzt sich für die Umwelt ein.	Он выступает за защиту окружающей среды.
+B2	offensichtlich			очевидный	Das ist doch offensichtlich.	Это же очевидно.
+B2	erheblich			значительный	Die Kosten sind erheblich gestiegen.	Расходы значительно выросли.
+B2	vorläufig			временный, пока что	Das ist nur eine vorläufige Lösung.	Это лишь временное решение.
+B2	zuständig			ответственный, компетентный	Wer ist dafür zuständig?	Кто за это отвечает?
+B2	umstritten			спорный	Das Thema ist sehr umstritten.	Эта тема очень спорная.
+B2	nachhaltig			устойчивый, долговременный	Wir wollen nachhaltig leben.	Мы хотим жить экологично.
+B2	vielfältig			разнообразный	Das Angebot ist vielfältig.	Предложение разнообразное.
+B2	ausreichend			достаточный	Die Zeit ist nicht ausreichend.	Времени недостаточно.
+B2	angemessen			соответствующий, уместный	Die Strafe ist angemessen.	Наказание соразмерно.
+B2	selbstverständlich			само собой разумеется	Selbstverständlich helfe ich dir.	Конечно, я тебе помогу.
+B2	dennoch			тем не менее	Es war schwer, dennoch haben wir es geschafft.	Было трудно, тем не менее мы справились.
+B2	hingegen			напротив, зато	Er ist ruhig, sie hingegen ist laut.	Он спокойный, она же шумная.
+B2	keineswegs			ни в коем случае	Das ist keineswegs sicher.	Это вовсе не точно.
+B2	überwiegend			преимущественно	Die Kunden sind überwiegend jung.	Клиенты в основном молодые.
+B2	infolgedessen			вследствие этого	Es regnete stark, infolgedessen fiel das Spiel aus.	Шёл сильный дождь, поэтому игру отменили.

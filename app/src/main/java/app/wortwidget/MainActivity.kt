@@ -28,6 +28,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -459,7 +460,7 @@ fun DictionaryScreen(store: Store, speak: (String) -> Unit) {
     }
 
     Column(Modifier.fillMaxSize()) {
-        ScreenTitle("Словарь", "${store.words.size} слов · A1–B1")
+        ScreenTitle("Словарь", "${store.words.size} слов · A1–B2")
         OutlinedTextField(
             value = query,
             onValueChange = { query = it },
@@ -473,7 +474,7 @@ fun DictionaryScreen(store: Store, speak: (String) -> Unit) {
             shape = RoundedCornerShape(16.dp)
         )
         Row(
-            Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp),
+            Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 6.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp)
         ) {
             FilterChip(selected = level == null, onClick = { level = null }, label = { Text("Все") })
@@ -815,6 +816,7 @@ private fun levelName(level: String) = when (level) {
     "A1" -> "начальный"
     "A2" -> "элементарный"
     "B1" -> "средний"
+    "B2" -> "выше среднего"
     else -> ""
 }
 

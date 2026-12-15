@@ -39,7 +39,7 @@ object Articles {
 }
 
 object WordRepository {
-    val LEVELS = listOf("A1", "A2", "B1")
+    val LEVELS = listOf("A1", "A2", "B1", "B2")
 
     @Volatile private var cache: List<Word>? = null
 
