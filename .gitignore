@@ -5,3 +5,9 @@ local.properties
 *.iml
 WortWidget.apk
 keystore/
+ios/build/
+ios/Payload/
+ios/*.ipa
+ios/*.xcodeproj/
+ios/App/Info.plist
+ios/Widget/Info.plist
