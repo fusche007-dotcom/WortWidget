@@ -11,3 +11,4 @@ ios/*.ipa
 ios/*.xcodeproj/
 ios/App/Info.plist
 ios/Widget/Info.plist
+WortWidget.ipa
